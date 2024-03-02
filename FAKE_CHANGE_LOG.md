@@ -11,3 +11,4 @@
 2024-03-01 15:13:37 +0000 - Added support for Docker deployment
 2024-03-01 16:32:25 +0000 - Implemented email verification for user registration
 2024-03-01 12:15:05 +0000 - Implemented RESTful API endpoints
+2024-03-02 12:43:32 +0000 - Added support for webhooks
