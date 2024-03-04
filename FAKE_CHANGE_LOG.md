@@ -14,3 +14,4 @@
 2024-03-02 12:43:32 +0000 - Added support for webhooks
 2024-03-04 15:40:54 +0000 - Added support for webhooks
 2024-03-04 14:38:48 +0000 - Fixed issue with memory
+2024-03-04 18:32:57 +0000 - Refactored code for better readability
