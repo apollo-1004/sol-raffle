@@ -43,3 +43,4 @@
 2024-04-12 17:05:14 +0000 - Refactored code to adhere to PEP 8 guidelines
 2024-04-12 17:11:42 +0000 - Implemented client-side validation for forms
 2024-04-12 08:18:16 +0000 - Added support for OAuth authentication
+2024-04-13 15:57:11 +0000 - Added logging for debugging purposes
